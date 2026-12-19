@@ -33,3 +33,6 @@ logs/
 # Installer artifacts (built, not committed — see tools/make-setup.sh)
 dist/
 installer/Setup/payload.zip
+
+# Deliverable copy at repo root (built artifact, not committed)
+/J.O.I-Setup.exe
