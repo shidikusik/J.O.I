@@ -1,0 +1,12 @@
+<Project>
+  <!--
+    The WindowsDesktop SDK injects `System.Drawing` and `System.Windows.Forms`
+    as implicit global usings when UseWindowsForms=true, which makes every
+    `System.Windows.*` type ambiguous (MessageBox, Pen, Color, …). The app uses
+    WinForms only in App.xaml.cs with fully-qualified names, so drop them.
+  -->
+  <ItemGroup Condition="'$(UseWindowsForms)' == 'true'">
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+</Project>

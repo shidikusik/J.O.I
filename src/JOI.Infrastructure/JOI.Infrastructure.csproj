@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework Condition="'$(JoiTfm)' == ''">net10.0</TargetFramework>
+    <RootNamespace>JOI.Infrastructure</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\JOI.Core\JOI.Core.csproj" />
+    <ProjectReference Include="..\JOI.AI\JOI.AI.csproj" />
+    <ProjectReference Include="..\JOI.Memory\JOI.Memory.csproj" />
+    <ProjectReference Include="..\JOI.Data\JOI.Data.csproj" />
+    <ProjectReference Include="..\JOI.Avatar\JOI.Avatar.csproj" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.0" />
+  </ItemGroup>
+</Project>

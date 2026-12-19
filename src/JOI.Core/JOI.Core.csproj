@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework Condition="'$(JoiTfm)' == ''">net10.0</TargetFramework>
+    <RootNamespace>JOI.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

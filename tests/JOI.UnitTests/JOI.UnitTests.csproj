@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework Condition="'$(JoiTfm)' == ''">net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>JOI.UnitTests</RootNamespace>
+    <AssemblyName>JOI.UnitTests</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\JOI.Core\JOI.Core.csproj" />
+    <ProjectReference Include="..\..\src\JOI.AI\JOI.AI.csproj" />
+    <ProjectReference Include="..\..\src\JOI.Memory\JOI.Memory.csproj" />
+    <ProjectReference Include="..\..\src\JOI.Data\JOI.Data.csproj" />
+    <ProjectReference Include="..\..\src\JOI.Avatar\JOI.Avatar.csproj" />
+    <ProjectReference Include="..\..\src\JOI.Infrastructure\JOI.Infrastructure.csproj" />
+    <ProjectReference Include="..\JOI.TestKit\JOI.TestKit.csproj" />
+  </ItemGroup>
+</Project>

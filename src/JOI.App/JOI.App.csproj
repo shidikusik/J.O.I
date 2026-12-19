@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>JOI.App</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\assets\joi.ico</ApplicationIcon>
+    <AssemblyName>JOI</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <SelfContained Condition="'$(Configuration)' == 'Release'">true</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\JOI.Core\JOI.Core.csproj" />
+    <ProjectReference Include="..\JOI.AI\JOI.AI.csproj" />
+    <ProjectReference Include="..\JOI.Memory\JOI.Memory.csproj" />
+    <ProjectReference Include="..\JOI.Data\JOI.Data.csproj" />
+    <ProjectReference Include="..\JOI.Avatar\JOI.Avatar.csproj" />
+    <ProjectReference Include="..\JOI.Infrastructure\JOI.Infrastructure.csproj" />
+    <ProjectReference Include="..\JOI.Voice\JOI.Voice.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\**\*.png" Link="assets\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
